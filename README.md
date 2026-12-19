@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Victor 👋
 
-<!--
-**Beatsex/Beatsex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Music producer and mixing/mastering engineer**, known as **beatsexuell**. I master tracks for other artists and build the audio tools I want to use myself.
 
-Here are some ideas to get you started:
+## Audio plugins
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: granular / micro-loop multi-effect and phrase looper with two engines, a looper, reverb and MIDI learn.
+
+**[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it.
+
+**[throwdelay](https://github.com/Beatsex/throwdelay)**: a vocal delay that throws by itself. Look-ahead phrase detection opens the delay only at phrase ends. VST3, CLAP, LV2, AU.
+
+## Tools and tech
+
+C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Claude Code plugins
+
+## Find me
+
+[Instagram](https://www.instagram.com/beatsexuell) · [GitHub](https://github.com/Beatsex)
