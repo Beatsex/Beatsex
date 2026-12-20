@@ -10,9 +10,15 @@
 
 **[throwdelay](https://github.com/Beatsex/throwdelay)**: a vocal delay that throws by itself. Look-ahead phrase detection opens the delay only at phrase ends. VST3, CLAP, LV2, AU.
 
+## Web tools
+
+**[PatchCycle](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules, mix in dB, and every change becomes readable Strudel code. A desktop build runs on Tauri, and agents can build and measure projects through a command line and an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
+
+[![PatchCycle: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
+
 ## Tools and tech
 
-C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Claude Code plugins
+C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Strudel · Tauri · Claude Code plugins
 
 ## Find me
 
