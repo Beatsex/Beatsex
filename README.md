@@ -4,21 +4,33 @@
 
 ## Audio plugins
 
-**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: granular / micro-loop multi-effect and phrase looper with two engines, a looper, reverb and MIDI learn.
+**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: granular / micro-loop multi-effect with four engines, two of them at a time in serial or parallel, plus a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
 
-**[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it.
+**[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it. 355 presets. VST3, CLAP, LV2, AU.
 
 **[throwdelay](https://github.com/Beatsex/throwdelay)**: a vocal delay that throws by itself. Look-ahead phrase detection opens the delay only at phrase ends. VST3, CLAP, LV2, AU.
 
 ## Web tools
 
-**[PatchCycle](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules, mix in dB, and every change becomes readable Strudel code. A desktop build runs on Tauri, and agents can build and measure projects through a command line and an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
+**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules, mix in dB, and every change becomes readable Strudel code. A desktop build runs on Tauri, and agents can build and measure projects through a command line and an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
 
-[![PatchCycle: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
+[![Strudel Interface: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
+
+**[Korn](https://github.com/Beatsex/korn)**: a granular and spectral synth in the browser, on phone and desktop. Load or record a sound, freeze it, paint its spectrum or stretch it up to 200×. [Open it](https://beatsex.github.io/korn/).
+
+**[SLICE // 01](https://github.com/Beatsex/SLICE-__-01)**: a multi-sample slice sequencer in plain HTML and JavaScript.
+
+## Claude Code plugins
+
+**[aesthetics-skill](https://github.com/Beatsex/aesthetics-skill)**: art direction from a local, offline index of the Aesthetics Wiki, with a read-only MCP server.
+
+**[log-insights](https://github.com/Beatsex/claude-log-insights)**: turns your local Claude Code logs into two reports: which skills you really use, and why tool calls fail.
+
+**[beatsexuell-dev](https://github.com/Beatsex/beatsexuell-dev)**: workflow skills for building audio plugins and music apps, plus a reviewer for real-time-safe DSP code.
 
 ## Tools and tech
 
-C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Strudel · Tauri · Claude Code plugins
+C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
 
 ## Find me
 
