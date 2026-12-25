@@ -1,12 +1,20 @@
+![beatsexuell](assets/banner.svg)
+
 # Hi, I'm Victor 👋
 
 **Music producer and mixing/mastering engineer**, known as **beatsexuell**. I master tracks for other artists and build the audio tools I want to use myself.
 
 ## Audio plugins
 
+[![One waveform breaks up into grains](assets/grainsexuell.svg)](https://github.com/Beatsex/grainsexuell)
+
 **[grainsexuell](https://github.com/Beatsex/grainsexuell)**: granular / micro-loop multi-effect with four engines, two of them at a time in serial or parallel, plus a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
 
+[![Twelve branches grow out of one seed](assets/gensexuell.svg)](https://github.com/Beatsex/gensexuell)
+
 **[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it. 355 presets. VST3, CLAP, LV2, AU.
+
+[![Two vocal phrases, with echoes only after each phrase ends](assets/throwdelay.svg)](https://github.com/Beatsex/throwdelay)
 
 **[throwdelay](https://github.com/Beatsex/throwdelay)**: a vocal delay that throws by itself. Look-ahead phrase detection opens the delay only at phrase ends. VST3, CLAP, LV2, AU.
 
