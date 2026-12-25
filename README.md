@@ -1,4 +1,4 @@
-![beatsexuell](assets/banner.png)
+![beatsexuell](assets/banner.svg)
 
 # Hi, I'm Victor 👋
 
