@@ -8,7 +8,7 @@
 
 [![grainsexuell: engine selection, grain activity display and sliders](assets/grainsexuell.png)](https://github.com/Beatsex/grainsexuell)
 
-**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: granular / micro-loop multi-effect with four engines, two of them at a time in serial or parallel, plus a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
+**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: a granular and micro-loop multi-effect. You run two of its four engines at a time, in series or in parallel. It also has a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
 
 [![gensexuell: a seed with twelve branches, one per note, above a keyboard](assets/gensexuell.png)](https://github.com/Beatsex/gensexuell)
 
@@ -16,11 +16,11 @@
 
 [![Throw Delay: phrase detection, throw window and echo display](assets/throwdelay.png)](https://github.com/Beatsex/throwdelay)
 
-**[throwdelay](https://github.com/Beatsex/throwdelay)**: a vocal delay that throws by itself. Look-ahead phrase detection opens the delay only at phrase ends. VST3, CLAP, LV2, AU.
+**[throwdelay](https://github.com/Beatsex/throwdelay)**: an automatic throw delay for vocals. It looks ahead for the end of a phrase and opens the delay there. VST3, CLAP, LV2, AU.
 
 ## Web tools
 
-**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules, mix in dB, and every change becomes readable Strudel code. A desktop build runs on Tauri, and agents can build and measure projects through a command line and an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
+**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. There is a desktop build on Tauri, plus a command line and an MCP server that let agents build and measure projects. [Open it](https://beatsex.github.io/strudel-interface/).
 
 [![Strudel Interface: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
 
@@ -32,7 +32,7 @@
 
 **[aesthetics-skill](https://github.com/Beatsex/aesthetics-skill)**: art direction from a local, offline index of the Aesthetics Wiki, with a read-only MCP server.
 
-**[log-insights](https://github.com/Beatsex/claude-log-insights)**: turns your local Claude Code logs into two reports: which skills you really use, and why tool calls fail.
+**[log-insights](https://github.com/Beatsex/claude-log-insights)**: reads your local Claude Code logs and reports which skills you use and why tool calls fail.
 
 **[beatsexuell-dev](https://github.com/Beatsex/beatsexuell-dev)**: workflow skills for building audio plugins and music apps, plus a reviewer for real-time-safe DSP code.
 
