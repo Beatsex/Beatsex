@@ -38,6 +38,8 @@
 
 ## Tools and tech
 
+<img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 46%, C++ 30%, JavaScript 14%, HTML &amp; CSS 5%, Python 3%, Other under 1%">
+
 C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
 
 ## Find me
