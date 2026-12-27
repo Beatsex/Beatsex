@@ -1,22 +1,28 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/banner-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg"><img src="assets/banner.jpg" alt="beatsexuell"></picture>
 
-# Hi, I'm Victor 👋
+<h3 align="center">I build the audio tools I want to use myself.</h3>
+<p align="center">Victor Jörissen · music producer &amp; developer · <b>beatsexuell</b></p>
 
-**Music producer & developer**, known as **beatsexuell**. I build the audio tools I want to use myself, in C++, TypeScript, JavaScript and Python.
+<p align="center">
+  <a href="https://beatsex.github.io/strudel-interface/"><b>▶ Make a beat in the browser</b></a> ·
+  <a href="https://beatsex.github.io/korn/"><b>▶ Play with Korn</b></a> ·
+  <a href="#audio-plugins"><b>⬇ Get the plugins</b></a> ·
+  <a href="https://www.instagram.com/beatsexuell"><b>Instagram</b></a>
+</p>
 
 ## Audio plugins
 
 <a href="https://github.com/Beatsex/grainsexuell"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/grainsexuell-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/grainsexuell-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/grainsexuell-dark.jpg"><img src="assets/grainsexuell.jpg" alt="grainsexuell: engine selection, grain activity display and sliders"></picture></a>
 
-**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: a granular and micro-loop multi-effect. You run two of its four engines at a time, in series or in parallel. It also has a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
+**[grainsexuell](https://github.com/Beatsex/grainsexuell)**: a granular and micro-loop multi-effect. You run two of its four engines at a time, in series or in parallel. It also has a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2. **[Download](https://github.com/Beatsex/grainsexuell/releases/latest)**
 
 <a href="https://github.com/Beatsex/gensexuell"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/gensexuell-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/gensexuell-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/gensexuell-dark.jpg"><img src="assets/gensexuell.jpg" alt="gensexuell: a seed with twelve branches, one per note, above a keyboard"></picture></a>
 
-**[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it. 355 presets. VST3, CLAP, LV2, AU.
+**[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it. 355 presets. VST3, CLAP, LV2, AU. **[Download](https://github.com/Beatsex/gensexuell/releases/latest)**
 
 <a href="https://github.com/Beatsex/throwdelay"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/throwdelay-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/throwdelay-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/throwdelay-dark.jpg"><img src="assets/throwdelay.jpg" alt="Throw Delay: phrase detection, throw window and echo display"></picture></a>
 
-**[throwdelay](https://github.com/Beatsex/throwdelay)**: an automatic throw delay for vocals. It looks ahead for the end of a phrase and opens the delay there. VST3, CLAP, LV2, AU.
+**[throwdelay](https://github.com/Beatsex/throwdelay)**: an automatic throw delay for vocals. It looks ahead for the end of a phrase and opens the delay there. VST3, CLAP, LV2, AU. **[Download](https://github.com/Beatsex/throwdelay/releases/latest)**
 
 ## Web tools
 
@@ -40,8 +46,13 @@
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/languages-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 50%, C++ 28%, JavaScript 14%, CSS 4%, Python 3%, HTML 1%, Other under 1%"></picture>
 
+<details>
+<summary>Full toolbox</summary>
+
 C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
 
-## Find me
+</details>
 
-[Instagram](https://www.instagram.com/beatsexuell) · [GitHub](https://github.com/Beatsex)
+---
+
+<p align="center"><a href="https://www.instagram.com/beatsexuell">Instagram</a></p>
