@@ -20,7 +20,7 @@
 
 ## Web tools
 
-**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. There is a desktop build on Tauri, plus a command line and an MCP server that let agents build and measure projects. [Open it](https://beatsex.github.io/strudel-interface/).
+**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. Launch clips live and record them into the arrangement, or import MIDI files and Ableton Live Sets. There is a desktop build on Tauri, plus a command line and an MCP server that let agents build and measure projects. [Open it](https://beatsex.github.io/strudel-interface/).
 
 [![Strudel Interface: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
 
@@ -30,7 +30,7 @@
 
 ## Claude Code plugins
 
-**[aesthetics-skill](https://github.com/Beatsex/aesthetics-skill)**: art direction from a local, offline index of the Aesthetics Wiki, with a read-only MCP server.
+**[aesthetics-skill](https://github.com/Beatsex/aesthetics-skill)**: art direction for pages Claude builds. Name a feel and get a matching aesthetic with palette, motifs and sources, from a local index of the Aesthetics Wiki.
 
 **[log-insights](https://github.com/Beatsex/claude-log-insights)**: reads your local Claude Code logs and reports which skills you use and why tool calls fail.
 
@@ -38,9 +38,9 @@
 
 ## Tools and tech
 
-<img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 46%, C++ 30%, JavaScript 14%, HTML &amp; CSS 5%, Python 3%, Other under 1%">
+<img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 50%, C++ 28%, JavaScript 14%, CSS 4%, Python 3%, HTML 1%, Other under 1%">
 
-C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
+C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
 
 ## Find me
 
