@@ -1,4 +1,4 @@
-![beatsexuell](assets/banner.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg"><img src="assets/banner.jpg" alt="beatsexuell"></picture>
 
 # Hi, I'm Victor 👋
 
@@ -6,15 +6,15 @@
 
 ## Audio plugins
 
-[![grainsexuell: engine selection, grain activity display and sliders](assets/grainsexuell.png)](https://github.com/Beatsex/grainsexuell)
+<a href="https://github.com/Beatsex/grainsexuell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/grainsexuell-dark.jpg"><img src="assets/grainsexuell.jpg" alt="grainsexuell: engine selection, grain activity display and sliders"></picture></a>
 
 **[grainsexuell](https://github.com/Beatsex/grainsexuell)**: a granular and micro-loop multi-effect. You run two of its four engines at a time, in series or in parallel. It also has a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2.
 
-[![gensexuell: a seed with twelve branches, one per note, above a keyboard](assets/gensexuell.png)](https://github.com/Beatsex/gensexuell)
+<a href="https://github.com/Beatsex/gensexuell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gensexuell-dark.jpg"><img src="assets/gensexuell.jpg" alt="gensexuell: a seed with twelve branches, one per note, above a keyboard"></picture></a>
 
 **[gensexuell](https://github.com/Beatsex/gensexuell)**: a synthesizer you grow from a seed. Describe a sound in German or English, or drop in a sample and a neural net rebuilds it. 355 presets. VST3, CLAP, LV2, AU.
 
-[![Throw Delay: phrase detection, throw window and echo display](assets/throwdelay.png)](https://github.com/Beatsex/throwdelay)
+<a href="https://github.com/Beatsex/throwdelay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/throwdelay-dark.jpg"><img src="assets/throwdelay.jpg" alt="Throw Delay: phrase detection, throw window and echo display"></picture></a>
 
 **[throwdelay](https://github.com/Beatsex/throwdelay)**: an automatic throw delay for vocals. It looks ahead for the end of a phrase and opens the delay there. VST3, CLAP, LV2, AU.
 
@@ -22,7 +22,7 @@
 
 **[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. You can also launch clips live and record them into the arrangement, or import MIDI files and Ableton Live Sets. It runs as a desktop app too, built with Tauri. Agents can build and measure projects from the command line or through an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
 
-[![Strudel Interface: arrangement, module patcher, mixer and live Strudel code](https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png)](https://beatsex.github.io/strudel-interface/)
+<a href="https://beatsex.github.io/strudel-interface/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png"><img src="https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/theme-frutiger-aero.png" alt="Strudel Interface: arrangement, module patcher, mixer and live Strudel code"></picture></a>
 
 **[Korn](https://github.com/Beatsex/korn)**: a granular and spectral synth in the browser, on phone and desktop. Load or record a sound, freeze it, paint its spectrum or stretch it up to 200×. [Open it](https://beatsex.github.io/korn/).
 
@@ -38,7 +38,7 @@
 
 ## Tools and tech
 
-<img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 50%, C++ 28%, JavaScript 14%, CSS 4%, Python 3%, HTML 1%, Other under 1%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 50%, C++ 28%, JavaScript 14%, CSS 4%, Python 3%, HTML 1%, Other under 1%"></picture>
 
 C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
 
