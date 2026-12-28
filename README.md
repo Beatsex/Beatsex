@@ -12,6 +12,10 @@
 
 ## Audio plugins
 
+<a href="https://github.com/Beatsex/schachtel"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/schachtel-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/schachtel-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/schachtel-dark.jpg"><img src="assets/schachtel.jpg" alt="schachtel: three oscillators with wavetable display, filters, envelopes, LFO and modulation matrix"></picture></a>
+
+**[schachtel](https://github.com/Beatsex/schachtel)**: a 16-voice polyphonic MPE synthesizer written in Rust. Each voice has three oscillators with five engines (wavetable, sampler, granular, spectral, stretch), plus sub, noise and FM/PM/AM cross-modulation. Imports Vital and Serum 2 presets, with 47 factory presets. CLAP, VST3, AU, standalone.
+
 <a href="https://github.com/Beatsex/grainsexuell"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/grainsexuell-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/grainsexuell-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="assets/grainsexuell-dark.jpg"><img src="assets/grainsexuell.jpg" alt="grainsexuell: engine selection, grain activity display and sliders"></picture></a>
 
 **[grainsexuell](https://github.com/Beatsex/grainsexuell)**: a granular and micro-loop multi-effect. You run two of its four engines at a time, in series or in parallel. It also has a phrase looper, reverb, MIDI learn and 56 presets. VST3, AU, LV2. **[Download](https://github.com/Beatsex/grainsexuell/releases/latest)**
@@ -36,7 +40,7 @@
 
 ## Desktop apps
 
-**[rusampl](https://github.com/Beatsex/rusampl)**: a sample browser for Windows and macOS, written in Rust. It scans your folders, detects BPM and key, and exports samples as kits. Your audio files are never modified. There is no download yet, so you build it from source. The interface is in German.
+**[rusampl](https://github.com/Beatsex/rusampl)**: a sample browser for Windows and macOS, written in Rust. It scans your folders, detects BPM and key, and exports samples as kits — or sorts an unsorted folder straight into a kit. Your audio files are never modified. There is no download yet, so you build it from source. The interface is in German.
 
 ## Claude Code plugins
 
@@ -53,7 +57,7 @@
 <details>
 <summary>Full toolbox</summary>
 
-C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Rust · Swift · Python · Claude Code plugins
+Rust · C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Swift · Python · Claude Code plugins
 
 </details>
 
