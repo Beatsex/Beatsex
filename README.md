@@ -48,7 +48,7 @@
 
 ## Tools and tech
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/languages-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: Rust 53%, TypeScript 21%, C++ 10%, JavaScript 9%, CSS 3%, HTML 2%, Python 1%, Swift 1%, Other under 1%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/languages-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 49%, C++ 23%, JavaScript 12%, Rust 8%, CSS 3%, Python 3%, Swift 1%, HTML 1%, Other under 1%"></picture>
 
 <details>
 <summary>Full toolbox</summary>
