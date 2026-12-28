@@ -26,13 +26,17 @@
 
 ## Web tools
 
-**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. You can also launch clips live and record them into the arrangement, or import MIDI files and Ableton Live Sets. It runs as a desktop app too, built with Tauri. Agents can build and measure projects from the command line or through an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
+**[Strudel Interface](https://github.com/Beatsex/strudel-interface)**: a modular DAW in the browser, built on [Strudel](https://strudel.cc). Arrange clips, patch sounds from modules and mix in dB while the app writes your changes as readable Strudel code. Play notes in from your computer or MIDI keyboard, and automate the mixer and module knobs. You can also launch clips live and record them into the arrangement, or import MIDI files and Ableton Live Sets. It runs as a desktop app too, built with Tauri. Agents can build and measure projects from the command line or through an MCP server. [Open it](https://beatsex.github.io/strudel-interface/).
 
 <a href="https://beatsex.github.io/strudel-interface/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/strudel-interface-mobile-dark.jpg"><source media="(max-width: 600px)" srcset="assets/strudel-interface-mobile.jpg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/main.png"><img src="https://raw.githubusercontent.com/Beatsex/strudel-interface/main/docs/screenshots/theme-frutiger-aero.png" alt="Strudel Interface: arrangement, module patcher, mixer and live Strudel code"></picture></a>
 
 **[Korn](https://github.com/Beatsex/korn)**: a granular and spectral synth in the browser, on phone and desktop. Load or record a sound, freeze it, paint its spectrum or stretch it up to 200×. [Open it](https://beatsex.github.io/korn/).
 
 **[SLICE // 01](https://github.com/Beatsex/SLICE-__-01)**: a multi-sample slice sequencer in plain HTML and JavaScript.
+
+## Desktop apps
+
+**[rusampl](https://github.com/Beatsex/rusampl)**: a sample browser for Windows and macOS, written in Rust. It scans your folders, detects BPM and key, and exports samples as kits. Your audio files are never modified. There is no download yet, so you build it from source. The interface is in German.
 
 ## Claude Code plugins
 
@@ -44,12 +48,12 @@
 
 ## Tools and tech
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/languages-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 50%, C++ 28%, JavaScript 14%, CSS 4%, Python 3%, HTML 1%, Other under 1%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/languages-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages.svg" width="520" alt="Share of code lines: TypeScript 49%, C++ 23%, JavaScript 12%, Rust 8%, CSS 3%, Python 3%, Swift 1%, HTML 1%, Other under 1%"></picture>
 
 <details>
 <summary>Full toolbox</summary>
 
-C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Python · Claude Code plugins
+C++ / JUCE · VST3 · CLAP · LV2 · AU · Max/RNBO · Ableton Live · FL Studio · TypeScript · JavaScript · Web Audio · Strudel · Tauri · Rust · Swift · Python · Claude Code plugins
 
 </details>
 
